@@ -15,8 +15,8 @@ const app = express();
 app.use(
   cors({
     origin: [
-      "https://waffles.wizinoa.com/",
-      "https://admin.waffles.wizinoa.com",
+      "https://waffles.wizinoa.com",
+      // "https://admin.waffles.wizinoa.com",
       "http://localhost:5173",
       "http://localhost:5174",
       "http://localhost:5175"

@@ -13,13 +13,16 @@ import billRouter from "./routes/billRoute";
 dotenv.config();
 const app = express();
 app.use(
-    cors({
-        origin: function (origin, callback) {
-            callback(null, origin);
-        },
-        methods: ["GET", "POST", "DELETE", "PUT", "PATCH"],
-        credentials: true,
-    })
+  cors({
+    origin: [
+      "https://wafflespot.wizinoa.com",
+      "https://admin.wafflespot.wizinoa.com",
+      "http://localhost:5173",
+      "http://localhost:5174"
+    ],
+    credentials: true,
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE"]
+  })
 );
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
